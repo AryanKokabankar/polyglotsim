@@ -1,0 +1,25 @@
+# ───────────────────────── Python ─────────────────────────
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ───────────────────────── Jupyter ─────────────────────────
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# ───────────────────────── Models / caches (large, re-downloadable) ─────────────────────────
+*.pt
+*.bin
+*.onnx
+.cache/
+models/
+
+# ───────────────────────── OS / editor ─────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

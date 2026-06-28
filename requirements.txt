@@ -1,0 +1,27 @@
+# Speech-to-speech translation pipeline (ASR -> MT -> TTS)
+# Install with:  pip install -r requirements.txt
+
+# Core ML
+torch
+openai-whisper        # imported as `whisper` (ASR)
+transformers          # machine translation models
+numpy
+scipy
+
+# Text-to-speech
+edge-tts              # imported as `edge_tts`
+
+# Audio I/O
+sounddevice
+
+# Async support for notebooks
+nest-asyncio
+
+# Evaluation
+jiwer                 # ASR word error rate
+sacrebleu             # MT BLEU score
+
+# Notebook / visualization
+ipython
+ipywidgets
+matplotlib
